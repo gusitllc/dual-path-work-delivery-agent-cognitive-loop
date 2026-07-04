@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Dual-Path Work Delivery into an Agent Cognitive Loop"
+abstract: >-
+  This publication discloses, in enabling detail, a dual-path protocol for delivering work into an autonomous-agent cognitive loop. A fast path enqueues an item in-process onto a resident attention queue via a shared carrier (a config bridge, else a global handle) and is intentionally lossy: it never retries, never acknowledges, and fails soft to false. Correctness is not carried on the fast path; it is carried by a durable work-chain hub that is idempotent on a natural per-ask key. A watchdog derives liveness by joining the newest semantic progress note per task and escalates a stale chain exactly once per staleness-window crossing, using a monotonic last-escalated timestamp compared against a moving cutoff rather than a boolean flag, so a later crossing re-escalates. Act-phase dispatch runs through an extensible work-handler registry, and the email handler is anti-fabrication by contract: it may post only an attestable pickup note, so a hallucinated completion cannot silence the watchdog. This establishes dated public prior art over the composed delivery-and-verification protocol. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - autonomous agents
+  - work dispatch
+  - liveness detection
+  - escalation watchdog
+  - audit-trail-as-truth
+  - anti-fabrication
+  - cognitive loop
+  - idempotency
+repository-code: "https://github.com/gusitllc/dual-path-work-delivery-agent-cognitive-loop"

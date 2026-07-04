@@ -1,0 +1,27 @@
+{
+  "name": "dual-path-work-delivery-agent-cognitive-loop",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A lossy in-process fast path, progress-note-derived liveness, and a once-per-window-crossing escalation watchdog over a durable work-chain hub",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/dual-path-work-delivery-agent-cognitive-loop",
+  "keywords": [
+    "autonomous agents",
+    "work dispatch",
+    "liveness detection",
+    "escalation watchdog",
+    "audit-trail-as-truth",
+    "anti-fabrication",
+    "cognitive loop",
+    "idempotency"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

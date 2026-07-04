@@ -1,0 +1,14 @@
+{
+  "name": "dual-path-work-delivery-agent-cognitive-loop",
+  "description": "A lossy in-process fast path, progress-note-derived liveness, and a once-per-window-crossing escalation watchdog over a durable work-chain hub",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "work-orchestration",
+    "agent-runtime",
+    "liveness"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}
